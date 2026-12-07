@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 69 | 52 | 13 | 4 |
+| 70 | 53 | 13 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 18 days | 32 days | 65 |
+| 19 days | 32 days | 66 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-23 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
@@ -27,21 +26,22 @@
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
+| 2026-12-07 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 55% |
+| Array | 38 | 54% |
 | Two Pointers | 14 | 20% |
 | Hash Table | 13 | 19% |
 | Math | 13 | 19% |
+| Binary Tree | 11 | 16% |
+| Depth-First Search | 11 | 16% |
 | Sorting | 11 | 16% |
-| Binary Tree | 10 | 14% |
-| Depth-First Search | 10 | 14% |
+| Tree | 11 | 16% |
 | String | 10 | 14% |
-| Tree | 10 | 14% |
-| Binary Search | 8 | 12% |
+| Binary Search | 8 | 11% |
 
 ## Topics
 
@@ -50,7 +50,7 @@
 | [Array](Topics/array/) | 38 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
-| [Binary Tree](Topics/binary-tree/) | 10 |
+| [Binary Tree](Topics/binary-tree/) | 11 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -59,7 +59,7 @@
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 10 |
+| [Depth-First Search](Topics/depth-first-search/) | 11 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
@@ -81,10 +81,10 @@
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 11 |
-| [Stack](Topics/stack/) | 5 |
+| [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 10 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Tree](Topics/tree/) | 10 |
+| [Tree](Topics/tree/) | 11 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 14 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
