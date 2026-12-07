@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 70 | 53 | 13 | 4 |
+| 71 | 54 | 13 | 4 |
 
 ## Activity
 
@@ -26,7 +26,7 @@
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
-| 2026-12-07 | 1 |
+| 2026-12-07 | 2 |
 
 ## Top Tags
 
@@ -34,12 +34,12 @@
 | --- | ---: | ---: |
 | Array | 38 | 54% |
 | Two Pointers | 14 | 20% |
-| Hash Table | 13 | 19% |
-| Math | 13 | 19% |
-| Binary Tree | 11 | 16% |
-| Depth-First Search | 11 | 16% |
-| Sorting | 11 | 16% |
-| Tree | 11 | 16% |
+| Hash Table | 13 | 18% |
+| Math | 13 | 18% |
+| Binary Tree | 12 | 17% |
+| Depth-First Search | 12 | 17% |
+| Tree | 12 | 17% |
+| Sorting | 11 | 15% |
 | String | 10 | 14% |
 | Binary Search | 8 | 11% |
 
@@ -50,16 +50,16 @@
 | [Array](Topics/array/) | 38 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
-| [Binary Tree](Topics/binary-tree/) | 11 |
+| [Binary Tree](Topics/binary-tree/) | 12 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 6 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 7 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 11 |
+| [Depth-First Search](Topics/depth-first-search/) | 12 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
@@ -84,7 +84,7 @@
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 10 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Tree](Topics/tree/) | 11 |
+| [Tree](Topics/tree/) | 12 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 14 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
