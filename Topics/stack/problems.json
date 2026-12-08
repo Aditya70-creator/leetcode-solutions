@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-08T05:35:39.022Z",
+  "updatedAt": "2026-12-08T05:37:31.072Z",
   "problems": [
     {
       "frontendId": "20",
@@ -103,7 +103,7 @@
           "filename": "0145-binary-tree-postorder-traversal.java",
           "path": "0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.java",
           "sha": "3b9bd90e0df6eefe66a71900161cf0f685dee54f",
-          "lastSyncedAt": "2026-12-08T05:25:54.520Z"
+          "lastSyncedAt": "2026-12-08T05:37:31.072Z"
         }
       ]
     },
