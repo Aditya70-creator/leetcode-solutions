@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-08T05:41:04.179Z",
+  "updatedAt": "2026-12-08T05:43:46.993Z",
   "problems": [
     {
       "frontendId": "67",
@@ -23,7 +23,7 @@
           "filename": "0067-add-binary.java",
           "path": "0067-add-binary/0067-add-binary.java",
           "sha": "6b8687b5f290f1b8ca159f6355e62f6af883567f",
-          "lastSyncedAt": "2026-12-08T05:32:08.245Z"
+          "lastSyncedAt": "2026-12-08T05:43:46.993Z"
         }
       ]
     },
