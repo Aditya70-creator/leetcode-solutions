@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-08T05:29:24.141Z",
+  "updatedAt": "2026-12-08T05:29:42.993Z",
   "problems": [
     {
       "frontendId": "26",
@@ -203,7 +203,7 @@
           "filename": "0283-move-zeroes.java",
           "path": "0283-move-zeroes/0283-move-zeroes.java",
           "sha": "0db9250dc28d4caaec3a94755cf4df8ab9c1919d",
-          "lastSyncedAt": "2026-12-02T17:52:25.654Z"
+          "lastSyncedAt": "2026-12-08T05:29:42.993Z"
         }
       ]
     },
