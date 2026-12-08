@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-08T05:29:24.141Z",
+  "updatedAt": "2026-12-08T05:30:29.163Z",
   "problems": [
     {
       "frontendId": "75",
@@ -223,7 +223,7 @@
           "filename": "1464-maximum-product-of-two-elements-in-an-array.java",
           "path": "1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java",
           "sha": "87d4ffcd49c6021700d7d72bc1997fb3e4c6e382",
-          "lastSyncedAt": "2026-12-02T17:53:01.361Z"
+          "lastSyncedAt": "2026-12-08T05:30:29.163Z"
         }
       ]
     }
