@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-08T05:27:18.702Z",
+  "updatedAt": "2026-12-08T05:28:15.006Z",
   "problems": [
     {
       "frontendId": "94",
@@ -143,7 +143,7 @@
           "filename": "0111-minimum-depth-of-binary-tree.java",
           "path": "0111-minimum-depth-of-binary-tree/0111-minimum-depth-of-binary-tree.java",
           "sha": "3192c398d6f16bb176c99158d1d1d4858dba047a",
-          "lastSyncedAt": "2026-12-02T17:51:29.384Z"
+          "lastSyncedAt": "2026-12-08T05:28:15.006Z"
         }
       ]
     },
