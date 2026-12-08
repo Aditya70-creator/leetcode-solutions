@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-08T05:35:06.270Z",
+  "updatedAt": "2026-12-08T05:35:52.238Z",
   "problems": [
     {
       "frontendId": "2",
@@ -43,7 +43,7 @@
           "filename": "0021-merge-two-sorted-lists.java",
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
           "sha": "e109f33a2ba65df825dd0cc868026cdd485a3e07",
-          "lastSyncedAt": "2026-12-02T17:56:51.721Z"
+          "lastSyncedAt": "2026-12-08T05:35:52.238Z"
         }
       ]
     },
