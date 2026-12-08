@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-08T05:31:16.892Z",
+  "updatedAt": "2026-12-08T05:33:00.783Z",
   "problems": [
     {
       "frontendId": "75",
@@ -103,7 +103,7 @@
           "filename": "0268-missing-number.java",
           "path": "0268-missing-number/0268-missing-number.java",
           "sha": "958d3f4d3c1f507a720e5051e31fc6f7552e4199",
-          "lastSyncedAt": "2026-12-02T17:54:45.917Z"
+          "lastSyncedAt": "2026-12-08T05:33:00.783Z"
         }
       ]
     },
