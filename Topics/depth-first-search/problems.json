@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-08T05:34:19.670Z",
+  "updatedAt": "2026-12-08T05:35:39.022Z",
   "problems": [
     {
       "frontendId": "94",
@@ -23,7 +23,7 @@
           "filename": "0094-binary-tree-inorder-traversal.java",
           "path": "0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
           "sha": "88f0d09f11535bde84e72f127834c64322973af0",
-          "lastSyncedAt": "2026-12-02T17:56:43.796Z"
+          "lastSyncedAt": "2026-12-08T05:35:39.022Z"
         }
       ]
     },
