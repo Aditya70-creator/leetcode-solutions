@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-08T05:38:48.799Z",
+  "updatedAt": "2026-12-08T05:39:11.879Z",
   "problems": [
     {
       "frontendId": "75",
@@ -203,7 +203,7 @@
           "filename": "0561-array-partition.java",
           "path": "0561-array-partition/0561-array-partition.java",
           "sha": "e7441b8dbe37c1479528c3c825a0913016c3c20a",
-          "lastSyncedAt": "2026-12-08T05:27:29.600Z"
+          "lastSyncedAt": "2026-12-08T05:39:11.879Z"
         }
       ]
     },
