@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-08T05:30:57.016Z",
+  "updatedAt": "2026-12-08T05:31:24.647Z",
   "problems": [
     {
       "frontendId": "2",
@@ -263,7 +263,7 @@
           "filename": "3736-minimum-moves-to-equal-array-elements-iii.java",
           "path": "3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java",
           "sha": "7349bf88c735b6da8fcf9667330038da98eaf6e6",
-          "lastSyncedAt": "2026-12-02T17:53:40.457Z"
+          "lastSyncedAt": "2026-12-08T05:31:24.647Z"
         }
       ]
     }
