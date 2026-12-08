@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-08T05:43:23.663Z",
+  "updatedAt": "2026-12-08T05:44:17.328Z",
   "problems": [
     {
       "frontendId": "2",
@@ -143,7 +143,7 @@
           "filename": "0206-reverse-linked-list.java",
           "path": "0206-reverse-linked-list/0206-reverse-linked-list.java",
           "sha": "bf040b40505c5f2da63a4a96a509c8f30751e01b",
-          "lastSyncedAt": "2026-12-08T05:32:38.814Z"
+          "lastSyncedAt": "2026-12-08T05:44:17.328Z"
         }
       ]
     }
