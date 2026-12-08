@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-08T05:38:43.250Z",
+  "updatedAt": "2026-12-08T05:38:48.799Z",
   "problems": [
     {
       "frontendId": "1",
@@ -623,7 +623,7 @@
           "filename": "0506-relative-ranks.java",
           "path": "0506-relative-ranks/0506-relative-ranks.java",
           "sha": "461edd4675684dc051ea87a391eab19721c363ef",
-          "lastSyncedAt": "2026-12-08T05:27:10.514Z"
+          "lastSyncedAt": "2026-12-08T05:38:48.799Z"
         }
       ]
     },
