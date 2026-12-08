@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-08T05:44:22.722Z",
+  "updatedAt": "2026-12-08T05:45:37.165Z",
   "problems": [
     {
       "frontendId": "94",
@@ -183,7 +183,7 @@
           "filename": "0124-binary-tree-maximum-path-sum.java",
           "path": "0124-binary-tree-maximum-path-sum/0124-binary-tree-maximum-path-sum.java",
           "sha": "356a41c77be5b1ecb51f4272f901a522b24d4bcc",
-          "lastSyncedAt": "2026-12-08T05:34:05.224Z"
+          "lastSyncedAt": "2026-12-08T05:45:37.165Z"
         }
       ]
     },
