@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-08T05:40:16.674Z",
+  "updatedAt": "2026-12-08T05:40:35.989Z",
   "problems": [
     {
       "frontendId": "1",
@@ -243,7 +243,7 @@
           "filename": "0350-intersection-of-two-arrays-ii.java",
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java",
           "sha": "72c48e835769fdc05b19f43cebb54903c59918f5",
-          "lastSyncedAt": "2026-12-08T05:28:44.447Z"
+          "lastSyncedAt": "2026-12-08T05:40:35.989Z"
         }
       ]
     },
