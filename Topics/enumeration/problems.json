@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-02T17:51:10.633Z",
+  "updatedAt": "2026-12-08T05:27:50.555Z",
   "problems": [
     {
       "frontendId": "3411",
@@ -23,7 +23,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.java",
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "a523871135b647209e1b1bd5196b43ec5a425562",
-          "lastSyncedAt": "2026-12-02T17:51:10.633Z"
+          "lastSyncedAt": "2026-12-08T05:27:50.555Z"
         }
       ]
     }
