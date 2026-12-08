@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-08T05:43:57.747Z",
+  "updatedAt": "2026-12-08T05:44:11.670Z",
   "problems": [
     {
       "frontendId": "1",
@@ -343,7 +343,7 @@
           "filename": "0152-maximum-product-subarray.java",
           "path": "0152-maximum-product-subarray/0152-maximum-product-subarray.java",
           "sha": "bbba434c87dce913211547a5a5859c5751d049f2",
-          "lastSyncedAt": "2026-12-08T05:32:32.048Z"
+          "lastSyncedAt": "2026-12-08T05:44:11.670Z"
         }
       ]
     },
