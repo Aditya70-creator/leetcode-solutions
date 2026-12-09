@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-08T05:47:15.820Z",
+  "updatedAt": "2026-12-09T03:37:44.493Z",
   "problems": [
     {
       "frontendId": "94",
@@ -224,6 +224,26 @@
           "path": "0226-invert-binary-tree/0226-invert-binary-tree.java",
           "sha": "06ac1af816dcc57a650b0020b6adfda2ec8e835b",
           "lastSyncedAt": "2026-12-08T05:37:17.040Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "404",
+      "title": "Sum of Left Leaves",
+      "slug": "sum-of-left-leaves",
+      "problemName": "0404-sum-of-left-leaves",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-left-leaves/",
+      "folderPath": "0404-sum-of-left-leaves/",
+      "readmePath": "0404-sum-of-left-leaves/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0404-sum-of-left-leaves.java",
+          "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.java",
+          "sha": "a04778ebf24d74e9eb237e02059f6f7fe57d4bbb",
+          "lastSyncedAt": "2026-12-09T03:37:44.493Z"
         }
       ]
     },
