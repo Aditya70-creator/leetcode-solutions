@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-09T05:45:31.834Z",
+  "updatedAt": "2026-12-09T05:45:38.074Z",
   "problems": [
     {
       "frontendId": "26",
@@ -23,7 +23,7 @@
           "filename": "0026-remove-duplicates-from-sorted-array.c",
           "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.c",
           "sha": "9c3d1eef29cd8e6dbb8561101718f1dfeee8fe14",
-          "lastSyncedAt": "2026-12-09T05:26:50.551Z"
+          "lastSyncedAt": "2026-12-09T05:45:38.074Z"
         }
       ]
     },
