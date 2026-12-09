@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-09T05:43:00.760Z",
+  "updatedAt": "2026-12-09T05:43:16.338Z",
   "problems": [
     {
       "frontendId": "73",
@@ -23,7 +23,7 @@
           "filename": "0073-set-matrix-zeroes.java",
           "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.java",
           "sha": "3f6b7471d41c8319a515ea24fa114e6eb4be4d3c",
-          "lastSyncedAt": "2026-12-09T05:24:33.553Z"
+          "lastSyncedAt": "2026-12-09T05:43:16.338Z"
         }
       ]
     },
