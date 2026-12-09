@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-08T05:41:10.246Z",
+  "updatedAt": "2026-12-09T05:19:21.012Z",
   "problems": [
     {
       "frontendId": "219",
@@ -43,7 +43,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.java",
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "a523871135b647209e1b1bd5196b43ec5a425562",
-          "lastSyncedAt": "2026-12-08T05:39:37.354Z"
+          "lastSyncedAt": "2026-12-09T05:19:21.012Z"
         }
       ]
     }
