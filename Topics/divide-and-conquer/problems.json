@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-09T05:19:54.368Z",
+  "updatedAt": "2026-12-09T05:25:19.796Z",
   "problems": [
     {
       "frontendId": "4",
@@ -43,7 +43,7 @@
           "filename": "0108-convert-sorted-array-to-binary-search-tree.java",
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
           "sha": "2f0950e22d666171fd2e1af8b3bbb495eb20bf5d",
-          "lastSyncedAt": "2026-12-08T05:46:06.163Z"
+          "lastSyncedAt": "2026-12-09T05:25:19.796Z"
         }
       ]
     },
