@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-09T05:23:20.966Z",
+  "updatedAt": "2026-12-09T05:23:58.519Z",
   "problems": [
     {
       "frontendId": "67",
@@ -63,7 +63,7 @@
           "filename": "0268-missing-number.java",
           "path": "0268-missing-number/0268-missing-number.java",
           "sha": "958d3f4d3c1f507a720e5051e31fc6f7552e4199",
-          "lastSyncedAt": "2026-12-08T05:44:34.507Z"
+          "lastSyncedAt": "2026-12-09T05:23:58.519Z"
         }
       ]
     },
