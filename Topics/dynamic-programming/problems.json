@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-09T05:26:20.358Z",
+  "updatedAt": "2026-12-09T05:41:55.885Z",
   "problems": [
     {
       "frontendId": "85",
@@ -103,7 +103,7 @@
           "filename": "3882-minimum-xor-path-in-a-grid.java",
           "path": "3882-minimum-xor-path-in-a-grid/3882-minimum-xor-path-in-a-grid.java",
           "sha": "a12a2beb442604db53f645549c1ab9060379534e",
-          "lastSyncedAt": "2026-12-09T05:23:20.966Z"
+          "lastSyncedAt": "2026-12-09T05:41:55.885Z"
         }
       ]
     }
