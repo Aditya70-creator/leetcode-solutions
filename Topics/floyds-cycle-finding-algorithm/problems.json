@@ -5,7 +5,7 @@
     "name": "Floyd's Cycle Finding Algorithm",
     "tagId": "122033"
   },
-  "updatedAt": "2026-12-08T05:42:39.318Z",
+  "updatedAt": "2026-12-09T05:21:16.043Z",
   "problems": [
     {
       "frontendId": "141",
@@ -23,7 +23,7 @@
           "filename": "0141-linked-list-cycle.java",
           "path": "0141-linked-list-cycle/0141-linked-list-cycle.java",
           "sha": "51c04735209c43180cf1da1dd1e9bd14e164b3c4",
-          "lastSyncedAt": "2026-12-08T05:41:49.535Z"
+          "lastSyncedAt": "2026-12-09T05:21:16.043Z"
         }
       ]
     },
