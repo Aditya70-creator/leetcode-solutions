@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-09T05:37:22.162Z",
+  "updatedAt": "2026-12-09T05:38:41.154Z",
   "problems": [
     {
       "frontendId": "219",
@@ -23,7 +23,7 @@
           "filename": "0219-contains-duplicate-ii.java",
           "path": "0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
           "sha": "3d2b4d07c9378d1db31c6e0a6e0f7aea7fd69387",
-          "lastSyncedAt": "2026-12-09T05:20:38.162Z"
+          "lastSyncedAt": "2026-12-09T05:38:41.154Z"
         }
       ]
     },
