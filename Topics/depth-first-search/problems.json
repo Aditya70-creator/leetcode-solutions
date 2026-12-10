@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-10T02:15:07.903Z",
+  "updatedAt": "2026-12-10T02:16:17.618Z",
   "problems": [
     {
       "frontendId": "94",
@@ -283,7 +283,7 @@
           "filename": "0501-find-mode-in-binary-search-tree.java",
           "path": "0501-find-mode-in-binary-search-tree/0501-find-mode-in-binary-search-tree.java",
           "sha": "99c57caad12ca630ae810d94c7b0574ece886a95",
-          "lastSyncedAt": "2026-12-10T02:15:07.903Z"
+          "lastSyncedAt": "2026-12-10T02:16:17.618Z"
         }
       ]
     }
