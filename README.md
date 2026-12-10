@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 73 | 55 | 14 | 4 |
+| 74 | 56 | 14 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 21 days | 32 days | 68 |
+| 22 days | 32 days | 69 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-26 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-28 | 1 |
 | 2026-11-29 | 1 |
@@ -27,18 +26,19 @@
 | 2026-12-07 | 2 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 39 | 53% |
+| Binary Tree | 14 | 19% |
+| Depth-First Search | 14 | 19% |
+| Tree | 14 | 19% |
 | Two Pointers | 14 | 19% |
-| Binary Tree | 13 | 18% |
-| Depth-First Search | 13 | 18% |
 | Hash Table | 13 | 18% |
 | Math | 13 | 18% |
-| Tree | 13 | 18% |
 | Sorting | 11 | 15% |
 | String | 10 | 14% |
 | Binary Search | 8 | 11% |
@@ -49,8 +49,8 @@
 | --- | ---: |
 | [Array](Topics/array/) | 39 |
 | [Binary Search](Topics/binary-search/) | 8 |
-| [Binary Search Tree](Topics/binary-search-tree/) | 1 |
-| [Binary Tree](Topics/binary-tree/) | 13 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 2 |
+| [Binary Tree](Topics/binary-tree/) | 14 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -59,7 +59,7 @@
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 13 |
+| [Depth-First Search](Topics/depth-first-search/) | 14 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
@@ -84,7 +84,7 @@
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 10 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Tree](Topics/tree/) | 13 |
+| [Tree](Topics/tree/) | 14 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 14 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
