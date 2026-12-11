@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-10T02:16:17.618Z",
+  "updatedAt": "2026-12-11T02:51:50.517Z",
   "problems": [
     {
       "frontendId": "94",
@@ -284,6 +284,26 @@
           "path": "0501-find-mode-in-binary-search-tree/0501-find-mode-in-binary-search-tree.java",
           "sha": "99c57caad12ca630ae810d94c7b0574ece886a95",
           "lastSyncedAt": "2026-12-10T02:16:17.618Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "617",
+      "title": "Merge Two Binary Trees",
+      "slug": "merge-two-binary-trees",
+      "problemName": "0617-merge-two-binary-trees",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-binary-trees/",
+      "folderPath": "0617-merge-two-binary-trees/",
+      "readmePath": "0617-merge-two-binary-trees/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0617-merge-two-binary-trees.java",
+          "path": "0617-merge-two-binary-trees/0617-merge-two-binary-trees.java",
+          "sha": "ef7fa7f65acd76e2d031149b621b67edf8b2fd87",
+          "lastSyncedAt": "2026-12-11T02:51:50.517Z"
         }
       ]
     }
