@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-09T05:40:25.823Z",
+  "updatedAt": "2026-12-11T02:51:50.517Z",
   "problems": [
     {
       "frontendId": "100",
@@ -164,6 +164,26 @@
           "path": "0463-island-perimeter/0463-island-perimeter.java",
           "sha": "75b4cf2b4af9e76dc25f1a384cb66639b803138a",
           "lastSyncedAt": "2026-12-09T05:37:12.431Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "617",
+      "title": "Merge Two Binary Trees",
+      "slug": "merge-two-binary-trees",
+      "problemName": "0617-merge-two-binary-trees",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-binary-trees/",
+      "folderPath": "0617-merge-two-binary-trees/",
+      "readmePath": "0617-merge-two-binary-trees/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0617-merge-two-binary-trees.java",
+          "path": "0617-merge-two-binary-trees/0617-merge-two-binary-trees.java",
+          "sha": "ef7fa7f65acd76e2d031149b621b67edf8b2fd87",
+          "lastSyncedAt": "2026-12-11T02:51:50.517Z"
         }
       ]
     }
