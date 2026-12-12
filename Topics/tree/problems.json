@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-11T02:52:34.719Z",
+  "updatedAt": "2026-12-12T14:15:32.378Z",
   "problems": [
     {
       "frontendId": "94",
@@ -303,7 +303,7 @@
           "filename": "0617-merge-two-binary-trees.java",
           "path": "0617-merge-two-binary-trees/0617-merge-two-binary-trees.java",
           "sha": "ef7fa7f65acd76e2d031149b621b67edf8b2fd87",
-          "lastSyncedAt": "2026-12-11T02:52:34.719Z"
+          "lastSyncedAt": "2026-12-12T14:15:32.378Z"
         }
       ]
     }
