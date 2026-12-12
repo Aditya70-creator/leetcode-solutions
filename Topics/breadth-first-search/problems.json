@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-12T14:15:53.634Z",
+  "updatedAt": "2026-12-12T14:16:09.170Z",
   "problems": [
     {
       "frontendId": "100",
@@ -123,7 +123,7 @@
           "filename": "0226-invert-binary-tree.java",
           "path": "0226-invert-binary-tree/0226-invert-binary-tree.java",
           "sha": "06ac1af816dcc57a650b0020b6adfda2ec8e835b",
-          "lastSyncedAt": "2026-12-09T05:35:15.039Z"
+          "lastSyncedAt": "2026-12-12T14:16:09.170Z"
         }
       ]
     },
