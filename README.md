@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 76 | 58 | 14 | 4 |
+| 77 | 59 | 14 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 24 days | 32 days | 71 |
+| 25 days | 32 days | 72 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
@@ -27,20 +26,21 @@
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 39 | 51% |
-| Binary Tree | 15 | 20% |
-| Depth-First Search | 15 | 20% |
-| Tree | 15 | 20% |
+| Binary Tree | 15 | 19% |
+| Depth-First Search | 15 | 19% |
+| Tree | 15 | 19% |
 | Two Pointers | 14 | 18% |
 | Hash Table | 13 | 17% |
 | Math | 13 | 17% |
 | Sorting | 11 | 14% |
-| String | 10 | 13% |
+| String | 11 | 14% |
 | Breadth-First Search | 9 | 12% |
 
 ## Topics
@@ -82,7 +82,7 @@
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 11 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 10 |
+| [String](Topics/string/) | 11 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 15 |
 | [Trie](Topics/trie/) | 1 |
