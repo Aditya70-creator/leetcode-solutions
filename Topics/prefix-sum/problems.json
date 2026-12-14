@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T02:13:42.938Z",
+  "updatedAt": "2026-12-14T02:13:49.766Z",
   "problems": [
     {
       "frontendId": "238",
@@ -43,7 +43,7 @@
           "filename": "0303-range-sum-query-immutable.java",
           "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
           "sha": "d7cd1865e4bf343f1ad29524ae3306e90d45f8b2",
-          "lastSyncedAt": "2026-12-14T02:13:42.938Z"
+          "lastSyncedAt": "2026-12-14T02:13:49.766Z"
         }
       ]
     },
