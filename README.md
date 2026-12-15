@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 78 | 60 | 14 | 4 |
+| 79 | 61 | 14 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 26 days | 32 days | 73 |
+| 27 days | 32 days | 74 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
@@ -27,6 +26,7 @@
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
@@ -37,11 +37,11 @@
 | Depth-First Search | 15 | 19% |
 | Tree | 15 | 19% |
 | Two Pointers | 14 | 18% |
-| Hash Table | 13 | 17% |
-| Math | 13 | 17% |
+| Hash Table | 13 | 16% |
+| Math | 13 | 16% |
 | Sorting | 11 | 14% |
 | String | 11 | 14% |
-| Breadth-First Search | 9 | 12% |
+| Breadth-First Search | 9 | 11% |
 
 ## Topics
 
@@ -59,6 +59,7 @@
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
+| [Database](Topics/database/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 15 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
