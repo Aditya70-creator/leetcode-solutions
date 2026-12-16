@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T17:49:26.447Z",
+  "updatedAt": "2026-12-16T02:48:04.292Z",
   "problems": [
     {
       "frontendId": "1",
@@ -503,7 +503,7 @@
           "filename": "0303-range-sum-query-immutable.java",
           "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.java",
           "sha": "d7cd1865e4bf343f1ad29524ae3306e90d45f8b2",
-          "lastSyncedAt": "2026-12-14T17:39:05.763Z"
+          "lastSyncedAt": "2026-12-16T02:48:04.292Z"
         }
       ]
     },
