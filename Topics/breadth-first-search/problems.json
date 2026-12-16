@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-16T02:53:40.822Z",
+  "updatedAt": "2026-12-16T02:53:50.028Z",
   "problems": [
     {
       "frontendId": "100",
@@ -63,7 +63,7 @@
           "filename": "0104-maximum-depth-of-binary-tree.java",
           "path": "0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.java",
           "sha": "fb5431a0f6d7b77a87de9041664d25ffc64abc65",
-          "lastSyncedAt": "2026-12-14T17:44:34.530Z"
+          "lastSyncedAt": "2026-12-16T02:53:50.028Z"
         }
       ]
     },
