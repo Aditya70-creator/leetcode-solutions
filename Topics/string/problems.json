@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-18T13:03:57.221Z",
+  "updatedAt": "2026-12-18T13:04:11.323Z",
   "problems": [
     {
       "frontendId": "13",
@@ -143,7 +143,7 @@
           "filename": "0257-binary-tree-paths.java",
           "path": "0257-binary-tree-paths/0257-binary-tree-paths.java",
           "sha": "7dba0d98db7924c938d0aef9c5bb583ccc998237",
-          "lastSyncedAt": "2026-12-18T12:50:59.183Z"
+          "lastSyncedAt": "2026-12-18T13:04:11.323Z"
         }
       ]
     },
