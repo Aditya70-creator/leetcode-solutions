@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T12:57:39.090Z",
+  "updatedAt": "2026-12-18T12:57:44.875Z",
   "problems": [
     {
       "frontendId": "1",
@@ -583,7 +583,7 @@
           "filename": "0453-minimum-moves-to-equal-array-elements.java",
           "path": "0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.java",
           "sha": "3e4870bebea977f036372643f90d7f6f869251fb",
-          "lastSyncedAt": "2026-12-16T02:54:36.625Z"
+          "lastSyncedAt": "2026-12-18T12:57:44.875Z"
         }
       ]
     },
