@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T13:01:31.649Z",
+  "updatedAt": "2026-12-18T13:01:58.509Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,7 +103,7 @@
           "filename": "0027-remove-element.c",
           "path": "0027-remove-element/0027-remove-element.c",
           "sha": "9de73af2332ca590cc33ac8854368048bf8bd3a4",
-          "lastSyncedAt": "2026-12-14T17:49:14.929Z"
+          "lastSyncedAt": "2026-12-18T13:01:58.509Z"
         }
       ]
     },
