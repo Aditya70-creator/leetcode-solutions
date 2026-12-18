@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T13:06:39.297Z",
+  "updatedAt": "2026-12-18T13:06:44.312Z",
   "problems": [
     {
       "frontendId": "1",
@@ -623,7 +623,7 @@
           "filename": "0496-next-greater-element-i.java",
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "09c17552c9e654d3d7df29cf469bd5c32f7a9a0d",
-          "lastSyncedAt": "2026-12-18T12:53:23.423Z"
+          "lastSyncedAt": "2026-12-18T13:06:44.312Z"
         }
       ]
     },
