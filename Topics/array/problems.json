@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T15:19:01.564Z",
+  "updatedAt": "2026-12-19T15:19:18.489Z",
   "problems": [
     {
       "frontendId": "1",
@@ -763,7 +763,7 @@
           "filename": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray.java",
           "path": "3105-longest-strictly-increasing-or-strictly-decreasing-subarray/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.java",
           "sha": "8a363bf844cdf37a94bf6a8f19673de81b73386a",
-          "lastSyncedAt": "2026-12-18T13:09:35.117Z"
+          "lastSyncedAt": "2026-12-19T15:19:18.489Z"
         }
       ]
     },
