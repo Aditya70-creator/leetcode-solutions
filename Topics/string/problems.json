@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T15:13:19.183Z",
+  "updatedAt": "2026-12-19T15:13:36.477Z",
   "problems": [
     {
       "frontendId": "13",
@@ -223,7 +223,7 @@
           "filename": "1961-check-if-string-is-a-prefix-of-array.java",
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
           "sha": "2f985c56cc487021263babb75b99f6306d02796f",
-          "lastSyncedAt": "2026-12-19T15:13:19.183Z"
+          "lastSyncedAt": "2026-12-19T15:13:36.477Z"
         }
       ]
     },
