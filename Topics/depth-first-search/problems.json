@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-19T15:13:54.665Z",
+  "updatedAt": "2026-12-19T15:14:37.333Z",
   "problems": [
     {
       "frontendId": "94",
@@ -323,7 +323,7 @@
           "filename": "0617-merge-two-binary-trees.java",
           "path": "0617-merge-two-binary-trees/0617-merge-two-binary-trees.java",
           "sha": "ef7fa7f65acd76e2d031149b621b67edf8b2fd87",
-          "lastSyncedAt": "2026-12-18T13:05:00.604Z"
+          "lastSyncedAt": "2026-12-19T15:14:37.333Z"
         }
       ]
     }
