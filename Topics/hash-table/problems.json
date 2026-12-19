@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T15:16:16.173Z",
+  "updatedAt": "2026-12-19T15:16:20.910Z",
   "problems": [
     {
       "frontendId": "1",
@@ -283,7 +283,7 @@
           "filename": "0496-next-greater-element-i.java",
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "09c17552c9e654d3d7df29cf469bd5c32f7a9a0d",
-          "lastSyncedAt": "2026-12-18T13:06:44.312Z"
+          "lastSyncedAt": "2026-12-19T15:16:20.910Z"
         }
       ]
     }
