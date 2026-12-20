@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-19T15:24:34.509Z",
+  "updatedAt": "2026-12-20T11:55:16.743Z",
   "problems": [
     {
       "frontendId": "94",
@@ -243,7 +243,7 @@
           "filename": "0257-binary-tree-paths.java",
           "path": "0257-binary-tree-paths/0257-binary-tree-paths.java",
           "sha": "7dba0d98db7924c938d0aef9c5bb583ccc998237",
-          "lastSyncedAt": "2026-12-19T15:13:54.665Z"
+          "lastSyncedAt": "2026-12-20T11:55:16.743Z"
         }
       ]
     },
