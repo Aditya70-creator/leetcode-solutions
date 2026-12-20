@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-20T12:03:17.977Z",
+  "updatedAt": "2026-12-20T12:03:52.790Z",
   "problems": [
     {
       "frontendId": "2",
@@ -103,7 +103,7 @@
           "filename": "0083-remove-duplicates-from-sorted-list.java",
           "path": "0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.java",
           "sha": "b10e4e6fa0d28e904388653f978b3d080ee2b31e",
-          "lastSyncedAt": "2026-12-19T15:22:55.782Z"
+          "lastSyncedAt": "2026-12-20T12:03:52.790Z"
         }
       ]
     },
