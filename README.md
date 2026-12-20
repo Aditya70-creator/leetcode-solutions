@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 83 | 65 | 14 | 4 |
+| 84 | 66 | 14 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 31 days | 32 days | 78 |
+| 32 days | 32 days | 79 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-06 | 1 |
 | 2026-12-07 | 2 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
@@ -27,19 +26,20 @@
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 41 | 49% |
+| Array | 42 | 50% |
 | Binary Tree | 16 | 19% |
 | Depth-First Search | 16 | 19% |
 | Tree | 16 | 19% |
 | Two Pointers | 15 | 18% |
 | Hash Table | 14 | 17% |
 | String | 14 | 17% |
-| Math | 13 | 16% |
+| Math | 13 | 15% |
 | Sorting | 12 | 14% |
 | Binary Search | 9 | 11% |
 
@@ -47,7 +47,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 41 |
+| [Array](Topics/array/) | 42 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
@@ -75,14 +75,14 @@
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 7 |
 | [Math](Topics/math/) | 13 |
-| [Matrix](Topics/matrix/) | 5 |
+| [Matrix](Topics/matrix/) | 6 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
-| [Simulation](Topics/simulation/) | 2 |
+| [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 6 |
