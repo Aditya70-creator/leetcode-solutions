@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T15:26:47.087Z",
+  "updatedAt": "2026-12-20T11:53:09.934Z",
   "problems": [
     {
       "frontendId": "1",
@@ -664,6 +664,26 @@
           "path": "0561-array-partition/0561-array-partition.java",
           "sha": "e7441b8dbe37c1479528c3c825a0913016c3c20a",
           "lastSyncedAt": "2026-12-19T15:16:56.486Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "566",
+      "title": "Reshape the Matrix",
+      "slug": "reshape-the-matrix",
+      "problemName": "0566-reshape-the-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reshape-the-matrix/",
+      "folderPath": "0566-reshape-the-matrix/",
+      "readmePath": "0566-reshape-the-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0566-reshape-the-matrix.java",
+          "path": "0566-reshape-the-matrix/0566-reshape-the-matrix.java",
+          "sha": "c7aec0fdbcb63d80b57af5ace6a457626a7e51b9",
+          "lastSyncedAt": "2026-12-20T11:53:09.934Z"
         }
       ]
     },
