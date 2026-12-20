@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-20T12:01:01.195Z",
+  "updatedAt": "2026-12-20T12:02:50.716Z",
   "problems": [
     {
       "frontendId": "94",
@@ -203,7 +203,7 @@
           "filename": "0144-binary-tree-preorder-traversal.java",
           "path": "0144-binary-tree-preorder-traversal/0144-binary-tree-preorder-traversal.java",
           "sha": "003a08411d8ed46afc6d456bdcffb308748e0b88",
-          "lastSyncedAt": "2026-12-19T15:21:50.050Z"
+          "lastSyncedAt": "2026-12-20T12:02:50.716Z"
         }
       ]
     },
