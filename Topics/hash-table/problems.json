@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-21T04:21:02.809Z",
+  "updatedAt": "2026-12-21T04:22:18.290Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.java",
           "sha": "09c17552c9e654d3d7df29cf469bd5c32f7a9a0d",
           "lastSyncedAt": "2026-12-20T11:57:29.335Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1189",
+      "title": "Maximum Number of Balloons",
+      "slug": "maximum-number-of-balloons",
+      "problemName": "1189-maximum-number-of-balloons",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-balloons/",
+      "folderPath": "1189-maximum-number-of-balloons/",
+      "readmePath": "1189-maximum-number-of-balloons/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1189-maximum-number-of-balloons.java",
+          "path": "1189-maximum-number-of-balloons/1189-maximum-number-of-balloons.java",
+          "sha": "7ee297731e0aaea0c3a8f28e45c2774debdaacdf",
+          "lastSyncedAt": "2026-12-21T04:22:18.290Z"
         }
       ]
     }
