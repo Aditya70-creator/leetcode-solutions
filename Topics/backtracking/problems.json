@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-20T11:55:16.743Z",
+  "updatedAt": "2026-12-21T04:21:15.312Z",
   "problems": [
     {
       "frontendId": "257",
@@ -23,7 +23,7 @@
           "filename": "0257-binary-tree-paths.java",
           "path": "0257-binary-tree-paths/0257-binary-tree-paths.java",
           "sha": "7dba0d98db7924c938d0aef9c5bb583ccc998237",
-          "lastSyncedAt": "2026-12-20T11:55:16.743Z"
+          "lastSyncedAt": "2026-12-21T04:21:15.312Z"
         }
       ]
     }
