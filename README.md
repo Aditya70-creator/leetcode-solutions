@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 84 | 66 | 14 | 4 |
+| 85 | 67 | 14 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 32 days | 32 days | 79 |
+| 33 days | 33 days | 80 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-07 | 2 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
@@ -27,18 +26,19 @@
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 42 | 50% |
+| Array | 42 | 49% |
 | Binary Tree | 16 | 19% |
 | Depth-First Search | 16 | 19% |
 | Tree | 16 | 19% |
+| Hash Table | 15 | 18% |
+| String | 15 | 18% |
 | Two Pointers | 15 | 18% |
-| Hash Table | 14 | 17% |
-| String | 14 | 17% |
 | Math | 13 | 15% |
 | Sorting | 12 | 14% |
 | Binary Search | 9 | 11% |
@@ -58,7 +58,7 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 9 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
-| [Counting](Topics/counting/) | 1 |
+| [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 16 |
@@ -69,7 +69,7 @@
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 14 |
+| [Hash Table](Topics/hash-table/) | 15 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -86,7 +86,7 @@
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 14 |
+| [String](Topics/string/) | 15 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 16 |
 | [Trie](Topics/trie/) | 1 |
