@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 85 | 67 | 14 | 4 |
+| 86 | 68 | 14 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 33 days | 33 days | 80 |
+| 34 days | 34 days | 81 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
@@ -27,6 +26,7 @@
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
@@ -35,13 +35,13 @@
 | Array | 42 | 49% |
 | Binary Tree | 16 | 19% |
 | Depth-First Search | 16 | 19% |
+| Hash Table | 16 | 19% |
+| String | 16 | 19% |
 | Tree | 16 | 19% |
-| Hash Table | 15 | 18% |
-| String | 15 | 18% |
-| Two Pointers | 15 | 18% |
+| Two Pointers | 15 | 17% |
 | Math | 13 | 15% |
-| Sorting | 12 | 14% |
-| Binary Search | 9 | 11% |
+| Sorting | 13 | 15% |
+| Binary Search | 9 | 10% |
 
 ## Topics
 
@@ -58,7 +58,7 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 9 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
-| [Counting](Topics/counting/) | 2 |
+| [Counting](Topics/counting/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 16 |
@@ -68,8 +68,8 @@
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
-| [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 15 |
+| [Greedy](Topics/greedy/) | 2 |
+| [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -84,9 +84,9 @@
 | [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 12 |
+| [Sorting](Topics/sorting/) | 13 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 15 |
+| [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 16 |
 | [Trie](Topics/trie/) | 1 |
