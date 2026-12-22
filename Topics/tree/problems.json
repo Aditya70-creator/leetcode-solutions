@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-22T12:34:54.553Z",
+  "updatedAt": "2026-12-22T12:35:06.084Z",
   "problems": [
     {
       "frontendId": "94",
@@ -283,7 +283,7 @@
           "filename": "0404-sum-of-left-leaves.java",
           "path": "0404-sum-of-left-leaves/0404-sum-of-left-leaves.java",
           "sha": "a04778ebf24d74e9eb237e02059f6f7fe57d4bbb",
-          "lastSyncedAt": "2026-12-20T11:56:16.824Z"
+          "lastSyncedAt": "2026-12-22T12:35:06.084Z"
         }
       ]
     },
