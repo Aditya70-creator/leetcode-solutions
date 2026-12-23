@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T15:02:07.911Z",
+  "updatedAt": "2026-12-23T15:02:27.482Z",
   "problems": [
     {
       "frontendId": "1",
@@ -663,7 +663,7 @@
           "filename": "0561-array-partition.java",
           "path": "0561-array-partition/0561-array-partition.java",
           "sha": "e7441b8dbe37c1479528c3c825a0913016c3c20a",
-          "lastSyncedAt": "2026-12-20T11:58:01.282Z"
+          "lastSyncedAt": "2026-12-23T15:02:27.482Z"
         }
       ]
     },
