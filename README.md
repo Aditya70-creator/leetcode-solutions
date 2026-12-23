@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 86 | 68 | 14 | 4 |
+| 87 | 69 | 14 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 34 days | 34 days | 81 |
+| 35 days | 35 days | 82 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
@@ -27,17 +26,18 @@
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 42 | 49% |
-| Binary Tree | 16 | 19% |
-| Depth-First Search | 16 | 19% |
-| Hash Table | 16 | 19% |
-| String | 16 | 19% |
-| Tree | 16 | 19% |
+| Array | 42 | 48% |
+| Binary Tree | 17 | 20% |
+| Tree | 17 | 20% |
+| Depth-First Search | 16 | 18% |
+| Hash Table | 16 | 18% |
+| String | 16 | 18% |
 | Two Pointers | 15 | 17% |
 | Math | 13 | 15% |
 | Sorting | 13 | 15% |
@@ -50,8 +50,8 @@
 | [Array](Topics/array/) | 42 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
-| [Binary Search Tree](Topics/binary-search-tree/) | 2 |
-| [Binary Tree](Topics/binary-tree/) | 16 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 3 |
+| [Binary Tree](Topics/binary-tree/) | 17 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -88,7 +88,7 @@
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 1 |
-| [Tree](Topics/tree/) | 16 |
+| [Tree](Topics/tree/) | 17 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
