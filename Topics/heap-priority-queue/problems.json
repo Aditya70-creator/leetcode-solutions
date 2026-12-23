@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-20T12:00:43.639Z",
+  "updatedAt": "2026-12-23T15:02:07.911Z",
   "problems": [
     {
       "frontendId": "506",
@@ -23,7 +23,7 @@
           "filename": "0506-relative-ranks.java",
           "path": "0506-relative-ranks/0506-relative-ranks.java",
           "sha": "461edd4675684dc051ea87a391eab19721c363ef",
-          "lastSyncedAt": "2026-12-20T11:57:43.564Z"
+          "lastSyncedAt": "2026-12-23T15:02:07.911Z"
         }
       ]
     },
