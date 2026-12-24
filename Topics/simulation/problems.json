@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-23T15:06:45.243Z",
+  "updatedAt": "2026-12-24T04:49:45.879Z",
   "problems": [
     {
       "frontendId": "67",
@@ -44,6 +44,26 @@
           "path": "0566-reshape-the-matrix/0566-reshape-the-matrix.java",
           "sha": "c7aec0fdbcb63d80b57af5ace6a457626a7e51b9",
           "lastSyncedAt": "2026-12-23T14:58:46.298Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "867",
+      "title": "Transpose Matrix",
+      "slug": "transpose-matrix",
+      "problemName": "0867-transpose-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transpose-matrix/",
+      "folderPath": "0867-transpose-matrix/",
+      "readmePath": "0867-transpose-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0867-transpose-matrix.java",
+          "path": "0867-transpose-matrix/0867-transpose-matrix.java",
+          "sha": "1f66f3115e47903f688fb47fd80bdd5db751a895",
+          "lastSyncedAt": "2026-12-24T04:49:45.879Z"
         }
       ]
     },
