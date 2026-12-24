@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T15:10:22.358Z",
+  "updatedAt": "2026-12-24T04:49:45.879Z",
   "problems": [
     {
       "frontendId": "1",
@@ -704,6 +704,26 @@
           "path": "0704-binary-search/0704-binary-search.java",
           "sha": "c2ec1126673bf26bf8dc43dde7117cf79adf27f8",
           "lastSyncedAt": "2026-12-23T15:09:34.548Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "867",
+      "title": "Transpose Matrix",
+      "slug": "transpose-matrix",
+      "problemName": "0867-transpose-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transpose-matrix/",
+      "folderPath": "0867-transpose-matrix/",
+      "readmePath": "0867-transpose-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0867-transpose-matrix.java",
+          "path": "0867-transpose-matrix/0867-transpose-matrix.java",
+          "sha": "1f66f3115e47903f688fb47fd80bdd5db751a895",
+          "lastSyncedAt": "2026-12-24T04:49:45.879Z"
         }
       ]
     },
