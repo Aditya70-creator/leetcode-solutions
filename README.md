@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 88 | 70 | 14 | 4 |
+| 89 | 71 | 14 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 36 days | 36 days | 83 |
+| 37 days | 37 days | 84 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
@@ -27,15 +26,16 @@
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 49% |
-| Binary Tree | 17 | 19% |
-| Tree | 17 | 19% |
-| Depth-First Search | 16 | 18% |
+| Array | 43 | 48% |
+| Binary Tree | 18 | 20% |
+| Tree | 18 | 20% |
+| Depth-First Search | 17 | 19% |
 | Hash Table | 16 | 18% |
 | String | 16 | 18% |
 | Two Pointers | 15 | 17% |
@@ -51,7 +51,7 @@
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
-| [Binary Tree](Topics/binary-tree/) | 17 |
+| [Binary Tree](Topics/binary-tree/) | 18 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -61,7 +61,7 @@
 | [Counting](Topics/counting/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 16 |
+| [Depth-First Search](Topics/depth-first-search/) | 17 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -69,6 +69,7 @@
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 2 |
+| [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
@@ -87,8 +88,8 @@
 | [Sorting](Topics/sorting/) | 13 |
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 16 |
-| [String Matching](Topics/string-matching/) | 1 |
-| [Tree](Topics/tree/) | 17 |
+| [String Matching](Topics/string-matching/) | 2 |
+| [Tree](Topics/tree/) | 18 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
