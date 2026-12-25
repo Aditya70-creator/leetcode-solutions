@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-25T02:13:38.468Z",
+  "updatedAt": "2026-12-25T02:14:49.390Z",
   "problems": [
     {
       "frontendId": "94",
@@ -323,7 +323,7 @@
           "filename": "0572-subtree-of-another-tree.java",
           "path": "0572-subtree-of-another-tree/0572-subtree-of-another-tree.java",
           "sha": "5250818e21aa46b905e1f32957aa0a16737f0305",
-          "lastSyncedAt": "2026-12-25T02:13:38.468Z"
+          "lastSyncedAt": "2026-12-25T02:14:49.390Z"
         }
       ]
     },
