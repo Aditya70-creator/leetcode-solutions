@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-24T04:51:40.899Z",
+  "updatedAt": "2026-12-25T02:18:49.413Z",
   "problems": [
     {
       "frontendId": "26",
@@ -283,7 +283,7 @@
           "filename": "1961-check-if-string-is-a-prefix-of-array.java",
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
           "sha": "2f985c56cc487021263babb75b99f6306d02796f",
-          "lastSyncedAt": "2026-12-24T04:51:40.899Z"
+          "lastSyncedAt": "2026-12-25T02:18:49.413Z"
         }
       ]
     },
