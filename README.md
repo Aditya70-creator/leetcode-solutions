@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 89 | 71 | 14 | 4 |
+| 90 | 72 | 14 | 4 |
 
 ## Activity
 
@@ -26,21 +26,21 @@
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
-| 2026-12-25 | 1 |
+| 2026-12-25 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 43 | 48% |
-| Binary Tree | 18 | 20% |
-| Tree | 18 | 20% |
-| Depth-First Search | 17 | 19% |
+| Binary Tree | 19 | 21% |
+| Tree | 19 | 21% |
+| Depth-First Search | 18 | 20% |
 | Hash Table | 16 | 18% |
 | String | 16 | 18% |
 | Two Pointers | 15 | 17% |
-| Math | 13 | 15% |
-| Sorting | 13 | 15% |
+| Math | 13 | 14% |
+| Sorting | 13 | 14% |
 | Binary Search | 9 | 10% |
 
 ## Topics
@@ -51,7 +51,7 @@
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
-| [Binary Tree](Topics/binary-tree/) | 18 |
+| [Binary Tree](Topics/binary-tree/) | 19 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -61,7 +61,7 @@
 | [Counting](Topics/counting/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 17 |
+| [Depth-First Search](Topics/depth-first-search/) | 18 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -89,7 +89,7 @@
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 2 |
-| [Tree](Topics/tree/) | 18 |
+| [Tree](Topics/tree/) | 19 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
