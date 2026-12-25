@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-23T15:06:29.176Z",
+  "updatedAt": "2026-12-25T02:12:34.592Z",
   "problems": [
     {
       "frontendId": "28",
@@ -24,6 +24,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "07352e7a29c6e8b4a4fb0d8a7f7035624b96b02e",
           "lastSyncedAt": "2026-12-23T15:06:29.176Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "572",
+      "title": "Subtree of Another Tree",
+      "slug": "subtree-of-another-tree",
+      "problemName": "0572-subtree-of-another-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subtree-of-another-tree/",
+      "folderPath": "0572-subtree-of-another-tree/",
+      "readmePath": "0572-subtree-of-another-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0572-subtree-of-another-tree.java",
+          "path": "0572-subtree-of-another-tree/0572-subtree-of-another-tree.java",
+          "sha": "5250818e21aa46b905e1f32957aa0a16737f0305",
+          "lastSyncedAt": "2026-12-25T02:12:34.592Z"
         }
       ]
     }
