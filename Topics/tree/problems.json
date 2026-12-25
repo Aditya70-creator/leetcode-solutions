@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-25T02:14:49.390Z",
+  "updatedAt": "2026-12-25T02:16:27.159Z",
   "problems": [
     {
       "frontendId": "94",
@@ -344,6 +344,26 @@
           "path": "0617-merge-two-binary-trees/0617-merge-two-binary-trees.java",
           "sha": "ef7fa7f65acd76e2d031149b621b67edf8b2fd87",
           "lastSyncedAt": "2026-12-23T15:00:03.061Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "671",
+      "title": "Second Minimum Node In a Binary Tree",
+      "slug": "second-minimum-node-in-a-binary-tree",
+      "problemName": "0671-second-minimum-node-in-a-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/second-minimum-node-in-a-binary-tree/",
+      "folderPath": "0671-second-minimum-node-in-a-binary-tree/",
+      "readmePath": "0671-second-minimum-node-in-a-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0671-second-minimum-node-in-a-binary-tree.java",
+          "path": "0671-second-minimum-node-in-a-binary-tree/0671-second-minimum-node-in-a-binary-tree.java",
+          "sha": "5a1ae9a5c0afc84df36ba12485e06843b980944b",
+          "lastSyncedAt": "2026-12-25T02:16:27.159Z"
         }
       ]
     },
