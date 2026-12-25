@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 90 | 72 | 14 | 4 |
+| 91 | 72 | 15 | 4 |
 
 ## Activity
 
@@ -26,22 +26,22 @@
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
-| 2026-12-25 | 2 |
+| 2026-12-25 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 48% |
+| Array | 43 | 47% |
 | Binary Tree | 19 | 21% |
+| Depth-First Search | 19 | 21% |
 | Tree | 19 | 21% |
-| Depth-First Search | 18 | 20% |
 | Hash Table | 16 | 18% |
 | String | 16 | 18% |
-| Two Pointers | 15 | 17% |
-| Math | 13 | 14% |
+| Two Pointers | 15 | 16% |
+| Math | 14 | 15% |
 | Sorting | 13 | 14% |
-| Binary Search | 9 | 10% |
+| Breadth-First Search | 10 | 11% |
 
 ## Topics
 
@@ -52,16 +52,16 @@
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
 | [Binary Tree](Topics/binary-tree/) | 19 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 9 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 10 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 3 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 18 |
+| [Depth-First Search](Topics/depth-first-search/) | 19 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -75,7 +75,7 @@
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 7 |
-| [Math](Topics/math/) | 13 |
+| [Math](Topics/math/) | 14 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
