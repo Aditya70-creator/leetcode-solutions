@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-24T04:51:05.455Z",
+  "updatedAt": "2026-12-25T02:12:34.592Z",
   "problems": [
     {
       "frontendId": "94",
@@ -304,6 +304,26 @@
           "path": "0501-find-mode-in-binary-search-tree/0501-find-mode-in-binary-search-tree.java",
           "sha": "99c57caad12ca630ae810d94c7b0574ece886a95",
           "lastSyncedAt": "2026-12-23T15:00:15.154Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "572",
+      "title": "Subtree of Another Tree",
+      "slug": "subtree-of-another-tree",
+      "problemName": "0572-subtree-of-another-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subtree-of-another-tree/",
+      "folderPath": "0572-subtree-of-another-tree/",
+      "readmePath": "0572-subtree-of-another-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0572-subtree-of-another-tree.java",
+          "path": "0572-subtree-of-another-tree/0572-subtree-of-another-tree.java",
+          "sha": "5250818e21aa46b905e1f32957aa0a16737f0305",
+          "lastSyncedAt": "2026-12-25T02:12:34.592Z"
         }
       ]
     },
