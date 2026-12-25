@@ -5,7 +5,7 @@
     "name": "String Matching",
     "tagId": "61052"
   },
-  "updatedAt": "2026-12-25T02:14:49.390Z",
+  "updatedAt": "2026-12-25T02:17:52.282Z",
   "problems": [
     {
       "frontendId": "28",
@@ -43,7 +43,7 @@
           "filename": "0572-subtree-of-another-tree.java",
           "path": "0572-subtree-of-another-tree/0572-subtree-of-another-tree.java",
           "sha": "5250818e21aa46b905e1f32957aa0a16737f0305",
-          "lastSyncedAt": "2026-12-25T02:14:49.390Z"
+          "lastSyncedAt": "2026-12-25T02:17:52.282Z"
         }
       ]
     }
