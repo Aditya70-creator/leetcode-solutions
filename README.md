@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 91 | 72 | 15 | 4 |
+| 92 | 73 | 15 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 37 days | 37 days | 84 |
+| 38 days | 38 days | 85 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
@@ -27,27 +26,28 @@
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 3 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 47% |
+| Array | 44 | 48% |
 | Binary Tree | 19 | 21% |
 | Depth-First Search | 19 | 21% |
 | Tree | 19 | 21% |
-| Hash Table | 16 | 18% |
-| String | 16 | 18% |
+| Hash Table | 17 | 18% |
+| String | 16 | 17% |
 | Two Pointers | 15 | 16% |
 | Math | 14 | 15% |
-| Sorting | 13 | 14% |
+| Sorting | 14 | 15% |
 | Breadth-First Search | 10 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 43 |
+| [Array](Topics/array/) | 44 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
@@ -70,7 +70,7 @@
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 16 |
+| [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -83,9 +83,9 @@
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 13 |
+| [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 2 |
