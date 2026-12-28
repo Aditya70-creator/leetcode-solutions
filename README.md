@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 93 | 74 | 15 | 4 |
+| 94 | 74 | 16 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 39 days | 39 days | 86 |
+| 40 days | 40 days | 87 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
@@ -27,12 +26,13 @@
 | 2026-12-25 | 3 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 44 | 47% |
+| Array | 45 | 48% |
 | Binary Tree | 19 | 20% |
 | Depth-First Search | 19 | 20% |
 | Tree | 19 | 20% |
@@ -47,7 +47,7 @@
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 44 |
+| [Array](Topics/array/) | 45 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
@@ -80,7 +80,7 @@
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 3 |
+| [Prefix Sum](Topics/prefix-sum/) | 4 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 6 |
