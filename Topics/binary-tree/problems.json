@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-29T14:51:07.630Z",
+  "updatedAt": "2026-12-29T15:37:50.629Z",
   "problems": [
     {
       "frontendId": "94",
@@ -363,7 +363,7 @@
           "filename": "0671-second-minimum-node-in-a-binary-tree.java",
           "path": "0671-second-minimum-node-in-a-binary-tree/0671-second-minimum-node-in-a-binary-tree.java",
           "sha": "5a1ae9a5c0afc84df36ba12485e06843b980944b",
-          "lastSyncedAt": "2026-12-29T14:38:57.540Z"
+          "lastSyncedAt": "2026-12-29T15:37:50.629Z"
         }
       ]
     },
