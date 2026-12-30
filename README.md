@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 96 | 75 | 16 | 5 |
+| 97 | 76 | 16 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 41 days | 41 days | 88 |
+| 42 days | 42 days | 89 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
@@ -27,27 +26,28 @@
 | 2026-12-27 | 2 |
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 46 | 48% |
+| Array | 47 | 48% |
 | Binary Tree | 19 | 20% |
 | Depth-First Search | 19 | 20% |
 | Tree | 19 | 20% |
-| Hash Table | 17 | 18% |
-| String | 17 | 18% |
-| Math | 15 | 16% |
-| Two Pointers | 15 | 16% |
-| Sorting | 14 | 15% |
+| Hash Table | 18 | 19% |
+| String | 18 | 19% |
+| Math | 15 | 15% |
+| Two Pointers | 15 | 15% |
+| Sorting | 14 | 14% |
 | Breadth-First Search | 10 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 46 |
+| [Array](Topics/array/) | 47 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
@@ -59,7 +59,7 @@
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 10 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
-| [Counting](Topics/counting/) | 3 |
+| [Counting](Topics/counting/) | 4 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 19 |
@@ -72,7 +72,7 @@
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 17 |
+| [Hash Table](Topics/hash-table/) | 18 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -89,7 +89,7 @@
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 17 |
+| [String](Topics/string/) | 18 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 19 |
