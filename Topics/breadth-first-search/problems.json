@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-30T02:30:01.102Z",
+  "updatedAt": "2026-12-30T02:30:46.367Z",
   "problems": [
     {
       "frontendId": "100",
@@ -23,7 +23,7 @@
           "filename": "0100-same-tree.java",
           "path": "0100-same-tree/0100-same-tree.java",
           "sha": "14c134b4c7cdb33508a8195159e46b0e88671ddd",
-          "lastSyncedAt": "2026-12-29T14:46:05.731Z"
+          "lastSyncedAt": "2026-12-30T02:30:46.367Z"
         }
       ]
     },
