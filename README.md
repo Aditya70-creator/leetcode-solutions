@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 99 | 77 | 17 | 5 |
+| 100 | 77 | 18 | 5 |
 
 ## Activity
 
@@ -26,28 +26,28 @@
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 47 | 47% |
+| Array | 48 | 48% |
 | Binary Tree | 19 | 19% |
 | Depth-First Search | 19 | 19% |
 | Tree | 19 | 19% |
 | Hash Table | 18 | 18% |
 | String | 18 | 18% |
-| Math | 16 | 16% |
+| Math | 17 | 17% |
+| Sorting | 15 | 15% |
 | Two Pointers | 15 | 15% |
-| Sorting | 14 | 14% |
 | Breadth-First Search | 10 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 47 |
+| [Array](Topics/array/) | 48 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
@@ -71,14 +71,14 @@
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Graph Theory](Topics/graph/) | 2 |
-| [Greedy](Topics/greedy/) | 2 |
+| [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 18 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 7 |
-| [Math](Topics/math/) | 16 |
+| [Math](Topics/math/) | 17 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
@@ -88,7 +88,7 @@
 | [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 14 |
+| [Sorting](Topics/sorting/) | 15 |
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 18 |
 | [String Matching](Topics/string-matching/) | 2 |
