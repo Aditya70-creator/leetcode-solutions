@@ -5,8 +5,28 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-30T02:22:55.912Z",
+  "updatedAt": "2026-12-31T04:11:32.918Z",
   "problems": [
+    {
+      "frontendId": "1791",
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "problemName": "1791-find-center-of-star-graph",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-center-of-star-graph/",
+      "folderPath": "1791-find-center-of-star-graph/",
+      "readmePath": "1791-find-center-of-star-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1791-find-center-of-star-graph.java",
+          "path": "1791-find-center-of-star-graph/1791-find-center-of-star-graph.java",
+          "sha": "607db6014333043a3e4cb2b8b9394eca956750d7",
+          "lastSyncedAt": "2026-12-31T04:11:32.918Z"
+        }
+      ]
+    },
     {
       "frontendId": "3530",
       "title": "Maximum Profit from Valid Topological Order in DAG",
