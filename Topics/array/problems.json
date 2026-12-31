@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T04:31:59.642Z",
+  "updatedAt": "2026-12-31T04:32:15.143Z",
   "problems": [
     {
       "frontendId": "1",
@@ -963,7 +963,7 @@
           "filename": "3964-minimum-lights-to-illuminate-a-road.java",
           "path": "3964-minimum-lights-to-illuminate-a-road/3964-minimum-lights-to-illuminate-a-road.java",
           "sha": "d28b22fa21f44efe2e9e2e0e88519ef8abeb92b8",
-          "lastSyncedAt": "2026-12-30T02:23:12.092Z"
+          "lastSyncedAt": "2026-12-31T04:32:15.143Z"
         }
       ]
     }
