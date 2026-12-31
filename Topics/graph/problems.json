@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-31T04:31:43.730Z",
+  "updatedAt": "2026-12-31T04:31:59.642Z",
   "problems": [
     {
       "frontendId": "1791",
@@ -43,7 +43,7 @@
           "filename": "3530-maximum-profit-from-valid-topological-order-in-dag.java",
           "path": "3530-maximum-profit-from-valid-topological-order-in-dag/3530-maximum-profit-from-valid-topological-order-in-dag.java",
           "sha": "49f888d789e26ebf82e8aea2bcdbc02ec82de845",
-          "lastSyncedAt": "2026-12-30T02:22:55.912Z"
+          "lastSyncedAt": "2026-12-31T04:31:59.642Z"
         }
       ]
     }
