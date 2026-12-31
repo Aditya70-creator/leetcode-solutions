@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T04:33:12.450Z",
+  "updatedAt": "2026-12-31T04:33:50.945Z",
   "problems": [
     {
       "frontendId": "1",
@@ -683,7 +683,7 @@
           "filename": "0566-reshape-the-matrix.java",
           "path": "0566-reshape-the-matrix/0566-reshape-the-matrix.java",
           "sha": "c7aec0fdbcb63d80b57af5ace6a457626a7e51b9",
-          "lastSyncedAt": "2026-12-30T02:24:44.039Z"
+          "lastSyncedAt": "2026-12-31T04:33:50.945Z"
         }
       ]
     },
