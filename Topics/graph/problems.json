@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-31T04:11:32.918Z",
+  "updatedAt": "2026-12-31T04:13:09.628Z",
   "problems": [
     {
       "frontendId": "1791",
@@ -23,7 +23,7 @@
           "filename": "1791-find-center-of-star-graph.java",
           "path": "1791-find-center-of-star-graph/1791-find-center-of-star-graph.java",
           "sha": "607db6014333043a3e4cb2b8b9394eca956750d7",
-          "lastSyncedAt": "2026-12-31T04:11:32.918Z"
+          "lastSyncedAt": "2026-12-31T04:13:09.628Z"
         }
       ]
     },
