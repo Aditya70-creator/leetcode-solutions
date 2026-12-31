@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 97 | 76 | 16 | 5 |
+| 98 | 77 | 16 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 42 days | 42 days | 89 |
+| 43 days | 43 days | 90 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
@@ -27,17 +26,18 @@
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 47 | 48% |
-| Binary Tree | 19 | 20% |
-| Depth-First Search | 19 | 20% |
-| Tree | 19 | 20% |
-| Hash Table | 18 | 19% |
-| String | 18 | 19% |
+| Binary Tree | 19 | 19% |
+| Depth-First Search | 19 | 19% |
+| Tree | 19 | 19% |
+| Hash Table | 18 | 18% |
+| String | 18 | 18% |
 | Math | 15 | 15% |
 | Two Pointers | 15 | 15% |
 | Sorting | 14 | 14% |
@@ -69,7 +69,7 @@
 | [Dynamic Programming](Topics/dynamic-programming/) | 7 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
-| [Graph Theory](Topics/graph/) | 1 |
+| [Graph Theory](Topics/graph/) | 2 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 18 |
