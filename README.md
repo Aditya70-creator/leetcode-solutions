@@ -3,7 +3,7 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 98 | 77 | 16 | 5 |
+| 99 | 77 | 17 | 5 |
 
 ## Activity
 
@@ -26,19 +26,19 @@
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 47 | 48% |
+| Array | 47 | 47% |
 | Binary Tree | 19 | 19% |
 | Depth-First Search | 19 | 19% |
 | Tree | 19 | 19% |
 | Hash Table | 18 | 18% |
 | String | 18 | 18% |
-| Math | 15 | 15% |
+| Math | 16 | 16% |
 | Two Pointers | 15 | 15% |
 | Sorting | 14 | 14% |
 | Breadth-First Search | 10 | 10% |
@@ -57,6 +57,7 @@
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 10 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 4 |
@@ -77,7 +78,7 @@
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 7 |
-| [Math](Topics/math/) | 15 |
+| [Math](Topics/math/) | 16 |
 | [Matrix](Topics/matrix/) | 7 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
