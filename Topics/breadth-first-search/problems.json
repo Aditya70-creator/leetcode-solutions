@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2027-01-01T03:13:10.672Z",
+  "updatedAt": "2027-01-01T03:14:16.624Z",
   "problems": [
     {
       "frontendId": "100",
@@ -203,7 +203,7 @@
           "filename": "0637-average-of-levels-in-binary-tree.java",
           "path": "0637-average-of-levels-in-binary-tree/0637-average-of-levels-in-binary-tree.java",
           "sha": "eb0767f1522028049bb48704358b9977b063fd3d",
-          "lastSyncedAt": "2027-01-01T03:13:10.672Z"
+          "lastSyncedAt": "2027-01-01T03:14:16.624Z"
         }
       ]
     },
