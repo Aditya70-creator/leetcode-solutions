@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 100 | 77 | 18 | 5 |
+| 101 | 78 | 18 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 43 days | 43 days | 90 |
+| 44 days | 44 days | 91 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
@@ -27,21 +26,22 @@
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
 | 2026-12-31 | 3 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 48 | 48% |
-| Binary Tree | 19 | 19% |
-| Depth-First Search | 19 | 19% |
-| Tree | 19 | 19% |
+| Binary Tree | 20 | 20% |
+| Depth-First Search | 20 | 20% |
+| Tree | 20 | 20% |
 | Hash Table | 18 | 18% |
 | String | 18 | 18% |
 | Math | 17 | 17% |
 | Sorting | 15 | 15% |
 | Two Pointers | 15 | 15% |
-| Breadth-First Search | 10 | 10% |
+| Breadth-First Search | 11 | 11% |
 
 ## Topics
 
@@ -51,19 +51,19 @@
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 9 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 3 |
-| [Binary Tree](Topics/binary-tree/) | 19 |
+| [Binary Tree](Topics/binary-tree/) | 20 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Bitmask](Topics/bitmask/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 10 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 11 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 4 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Database](Topics/database/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 19 |
+| [Depth-First Search](Topics/depth-first-search/) | 20 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -93,7 +93,7 @@
 | [String](Topics/string/) | 18 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
-| [Tree](Topics/tree/) | 19 |
+| [Tree](Topics/tree/) | 20 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
