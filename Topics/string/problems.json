@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-31T04:36:24.011Z",
+  "updatedAt": "2027-01-02T01:04:04.161Z",
   "problems": [
     {
       "frontendId": "13",
@@ -204,6 +204,26 @@
           "path": "1189-maximum-number-of-balloons/1189-maximum-number-of-balloons.java",
           "sha": "7ee297731e0aaea0c3a8f28e45c2774debdaacdf",
           "lastSyncedAt": "2026-12-31T04:33:43.523Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "problemName": "1796-second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+      "folderPath": "1796-second-largest-digit-in-a-string/",
+      "readmePath": "1796-second-largest-digit-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1796-second-largest-digit-in-a-string.java",
+          "path": "1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java",
+          "sha": "9f9c5d8584b56a417129e1618ede7e603a96e406",
+          "lastSyncedAt": "2027-01-02T01:04:04.161Z"
         }
       ]
     },
