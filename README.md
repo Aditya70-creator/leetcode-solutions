@@ -3,17 +3,16 @@
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 101 | 78 | 18 | 5 |
+| 102 | 79 | 18 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 44 days | 44 days | 91 |
+| 45 days | 45 days | 92 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
@@ -27,17 +26,18 @@
 | 2026-12-30 | 1 |
 | 2026-12-31 | 3 |
 | 2027-01-01 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 48 | 48% |
+| Array | 48 | 47% |
 | Binary Tree | 20 | 20% |
 | Depth-First Search | 20 | 20% |
 | Tree | 20 | 20% |
-| Hash Table | 18 | 18% |
-| String | 18 | 18% |
+| Hash Table | 19 | 19% |
+| String | 19 | 19% |
 | Math | 17 | 17% |
 | Sorting | 15 | 15% |
 | Two Pointers | 15 | 15% |
@@ -73,7 +73,7 @@
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 18 |
+| [Hash Table](Topics/hash-table/) | 19 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -90,7 +90,7 @@
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 15 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 18 |
+| [String](Topics/string/) | 19 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 20 |
